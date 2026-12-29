@@ -1,25 +1,24 @@
-# Awesome Swarm Drones [![Awesome Lists](https://srv-cdn.himpfen.io/badges/awesome-lists/awesomelists-flat.svg)](https://github.com/awelist/awesome)
+# Awesome Swarm Drones
 
-[![GitHub Sponsor](https://srv-cdn.himpfen.io/badges/github/github-flat.svg)](https://github.com/sponsors/awelist) 
-[![Buy Me a Coffee](https://srv-cdn.himpfen.io/badges/buymeacoffee/buymeacoffee-flat.svg)](https://buymeacoffee.com/awesomelists) 
-[![Ko-Fi](https://srv-cdn.himpfen.io/badges/kofi/kofi-flat.svg)](https://ko-fi.com/awesomelists) 
-[![PayPal](https://srv-cdn.himpfen.io/badges/paypal/paypal-flat.svg)](https://www.paypal.com/donate/?hosted_button_id=3LLKRXJU44EJJ) <br />
-[![X](https://srv-cdn.himpfen.io/badges/twitter/twitter-flat.svg)](https://x.com/awelist) 
-[![Facebook](https://srv-cdn.himpfen.io/badges/facebook-pages/facebook-pages-flat.svg)](https://www.facebook.com/awesomelists)
+
+
+[![Awesome Lists](https://srv-cdn.himpfen.io/badges/awesome-lists/awesomelists-flat.svg)](https://github.com/awelist/awesome) [![GitHub Sponsor](https://srv-cdn.himpfen.io/badges/github/github-flat.svg)](https://github.com/sponsors/awelist) [![Buy Me a Coffee](https://srv-cdn.himpfen.io/badges/buymeacoffee/buymeacoffee-flat.svg)](https://buymeacoffee.com/awesomelists) [![Ko-Fi](https://srv-cdn.himpfen.io/badges/kofi/kofi-flat.svg)](https://ko-fi.com/awesomelists) [![X](https://srv-cdn.himpfen.io/badges/twitter/twitter-flat.svg)](https://x.com/awelist) [![Facebook](https://srv-cdn.himpfen.io/badges/facebook-pages/facebook-pages-flat.svg)](https://www.facebook.com/awesomelists) [![PayPal](https://srv-cdn.himpfen.io/badges/paypal/paypal-flat.svg)](https://www.paypal.com/donate/?hosted_button_id=3LLKRXJU44EJJ)
+
+## Table of Contents
+
+- [Frameworks & Middleware](#frameworks-middleware)
+- [Simulation & Testing](#simulation-testing)
+- [Swarm Control Algorithms](#swarm-control-algorithms)
+- [Research Papers & Publications](#research-papers-publications)
+- [Datasets](#datasets)
+- [Community & Learning](#community-learning)
+- [Related Awesome Lists](#related-awesome-lists)
+- [Contribute](#contribute)
+- [License](#license)
 
 > A curated list of tools, research papers, frameworks, and resources for swarm drones, multi-UAV systems, and coordinated aerial robotics.
 
 Swarm drones refer to multiple autonomous UAVs (Unmanned Aerial Vehicles) operating collectively using decentralized or centralized coordination strategies. Applications include search and rescue, agriculture, surveillance, and entertainment.
-
-## Contents
-
-- [Frameworks & Middleware](#frameworks--middleware)
-- [Simulation & Testing](#simulation--testing)
-- [Swarm Control Algorithms](#swarm-control-algorithms)
-- [Research Papers & Publications](#research-papers--publications)
-- [Datasets](#datasets)
-- [Community & Learning](#community--learning)
-- [Related Awesome Lists](#related-awesome-lists)
 
 ## Frameworks & Middleware
 
@@ -63,7 +62,7 @@ Swarm drones refer to multiple autonomous UAVs (Unmanned Aerial Vehicles) operat
 - **[Awesome Open-Source Drone Firmware](https://github.com/awelist/awesome-open-source-drone-firmware)**
 - **[Awesome Flight Controller Software](https://github.com/awelist/awesome-flight-controller-software)**
 - **[Awesome Robotics](https://github.com/awelist/awesome-robotics)**
-  
+
 ## Contribute
 
 Contributions are welcome. Please ensure your submission fully follows the requirements outlined in [`CONTRIBUTING.md`](CONTRIBUTING.md), including formatting, scope alignment, and category placement.
