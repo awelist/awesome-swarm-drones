@@ -59,9 +59,9 @@ Swarm drones refer to multiple autonomous UAVs (Unmanned Aerial Vehicles) operat
 
 ## Related Awesome Lists
 
-- **[Awesome Open-Source Drone Firmware](https://github.com/awelist/awesome-open-source-drone-firmware)**
-- **[Awesome Flight Controller Software](https://github.com/awelist/awesome-flight-controller-software)**
-- **[Awesome Robotics](https://github.com/awelist/awesome-robotics)**
+- [Awesome Open-Source Drone Firmware](https://github.com/awelist/awesome-open-source-drone-firmware)
+- [Awesome Flight Controller Software](https://github.com/awelist/awesome-flight-controller-software)
+- [Awesome Robotics](https://github.com/awelist/awesome-robotics)
 
 ## Contribute
 
